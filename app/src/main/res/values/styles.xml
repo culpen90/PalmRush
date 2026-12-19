@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Palm Rush</string>
+    <style name="GameTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">#101A32</item>
+        <item name="android:colorAccent">#46f6d1</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

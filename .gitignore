@@ -1,0 +1,21 @@
+.gradle/
+.idea/
+**/build/
+*.iml
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pass
+*.pem
+*.apk
+*.idsig
+*.aab
+keystore.properties
+.env
+local.properties
+.DS_Store
+
+# Local signing identity and generated distribution files
+.signing/
+dist/
